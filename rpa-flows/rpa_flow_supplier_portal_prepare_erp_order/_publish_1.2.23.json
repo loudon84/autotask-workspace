@@ -1,0 +1,9 @@
+{
+  "rpaFlowId": "rpa_flow_supplier_portal_prepare_erp_order",
+  "rpaFlowVersion": "1.2.23",
+  "rpaFlowVersionId": "81a87dd6-c458-4d2f-877b-8de4c2a9332a",
+  "packageChecksum": "sha256:669cfaa1bd72bc4a72f85baf9a7a4b13f521b5ace9b2079d7c5914a81c9d9d39",
+  "status": "PUBLISHED",
+  "workflowCode": "srm_prepare_erp_order",
+  "engine": "http://192.168.102.247:4610"
+}
