@@ -30,7 +30,9 @@ screenshot fails. A full-page capture of the long order detail hit Playwright's
 downloaded again. The shot is viewport-only and non-fatal. See
 [[rpa-flows/rpa_flow_supplier_portal_prepare_erp_order/1.2.21/flow.py#_capture_prepare_screenshot]].
 
-Official prepare-ERP `1.2.22` adds three ERP line fields from the just-downloaded xlsx, not from stored orders: `factoryLocation` is 料品名称, `custOrderLn` is 料品规格, and `lineComments` is 内码. Official portal 天地伟业-芯云 now runs this build. See [[rpa-flows/rpa_flow_supplier_portal_prepare_erp_order/1.2.22/flow.py#build_erp_draft]].
+Official prepare-ERP `1.2.22` adds three ERP line fields from the just-downloaded xlsx, not from stored orders: `factoryLocation` is 料品名称, `custOrderLn` is 料品规格, and `lineComments` is 内码. See [[rpa-flows/rpa_flow_supplier_portal_prepare_erp_order/1.2.22/flow.py#build_erp_draft]].
+
+Official prepare-ERP `1.2.23` still goes to ERP after a successful xlsx reconcile if the evidence wait fails. `#app` includes sidebar images; a broken one used to raise `ORDER_DETAIL_STABILITY_TIMEOUT` and re-download. Official portal 天地伟业-芯云 now runs this build. See [[rpa-flows/rpa_flow_supplier_portal_prepare_erp_order/1.2.23/flow.py#_capture_prepare_evidence]].
 
 Official statement generate `1.1.3` sets page size to 100, clicks the header
 checkbox, and pages only when 「共 N 条」is over 100. It checks that total
